@@ -16,6 +16,9 @@
         "issues": "https://github.com/ZakharovAndrew/yii2-user/issues",
         "source": "https://github.com/ZakharovAndrew/yii2-user"
     },
+    "scripts": {
+        "phpstan": "vendor/bin/phpstan"
+    },
     "require": {
         "php": ">=7.4",
         "yiisoft/yii2": "~2.0.45",
@@ -28,5 +31,9 @@
     },
     "fxp-asset": {
         "enabled": false
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.4",
+        "mspirkov/yii2-phpstan": "^0.22.0"
     }
 }
