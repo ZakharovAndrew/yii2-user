@@ -2,8 +2,7 @@
 
 namespace ZakharovAndrew\user\controllers;
 
-use Yii;
-use ZakharovAndrew\user\controllers\ParentController;
+use ParentController;
 use yii\web\NotFoundHttpException;
 use yii\filters\AccessControl;
 use ZakharovAndrew\user\Module;
@@ -24,10 +23,6 @@ class DashboardController extends ParentController
      */
     public function actionIndex($setting = null, $setting2 = null, $status = [])
     {
-        if (!Yii::$app->user->identity->hasRole('admin')) {
-            throw new NotFoundHttpException(Module::t('The requested page does not exist.'));
-        }
-        
         $settings = ArrayHelper::map(UserSettingsConfig::find()->all(), 'code', 'title');
 
         $setting_name = (!$setting || !isset($settings[$setting])) ? [array_key_first($settings)] : $setting;
