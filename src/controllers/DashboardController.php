@@ -2,10 +2,8 @@
 
 namespace ZakharovAndrew\user\controllers;
 
-use ParentController;
-use yii\web\NotFoundHttpException;
+use ZakharovAndrew\user\controllers\ParentController;
 use yii\filters\AccessControl;
-use ZakharovAndrew\user\Module;
 use ZakharovAndrew\user\models\UserSettings;
 use ZakharovAndrew\user\models\UserSettingsConfig;
 use ZakharovAndrew\user\models\User;
